@@ -1,14 +1,14 @@
 {
   "versao": 1,
-  "rodadaUTC": "2026-11-28 00:00:00",
-  "atualizadoUTC": "2026-11-28 11:43:42",
+  "rodadaUTC": "2026-11-28 12:00:00",
+  "atualizadoUTC": "2026-11-28 23:07:37",
   "quantidade": 199,
   "janelas": [
     {
       "inicioH": 0,
       "fimH": 24,
-      "validoDeUTC": "2026-11-28 00:00:00",
-      "validoAteUTC": "2026-11-29 00:00:00",
+      "validoDeUTC": "2026-11-28 12:00:00",
+      "validoAteUTC": "2026-11-29 12:00:00",
       "paineis": [
         {
           "code": "0001-Q1",
@@ -2204,8 +2204,8 @@
     {
       "inicioH": 24,
       "fimH": 48,
-      "validoDeUTC": "2026-11-29 00:00:00",
-      "validoAteUTC": "2026-11-30 00:00:00",
+      "validoDeUTC": "2026-11-29 12:00:00",
+      "validoAteUTC": "2026-11-30 12:00:00",
       "paineis": [
         {
           "code": "0001-Q1",
@@ -4401,8 +4401,8 @@
     {
       "inicioH": 48,
       "fimH": 72,
-      "validoDeUTC": "2026-11-30 00:00:00",
-      "validoAteUTC": "2026-12-01 00:00:00",
+      "validoDeUTC": "2026-11-30 12:00:00",
+      "validoAteUTC": "2026-12-01 12:00:00",
       "paineis": [
         {
           "code": "0001-Q1",
@@ -5521,7 +5521,7 @@
           "lon": -48.666,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 0,
+          "ecmwf54": 12.5,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -6258,7 +6258,7 @@
           "lon": -48.6363,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 0,
+          "ecmwf54": 12.5,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
