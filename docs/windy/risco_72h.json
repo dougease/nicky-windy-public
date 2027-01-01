@@ -1,14 +1,14 @@
 {
   "versao": 1,
-  "rodadaUTC": "2027-01-01 00:00:00",
-  "atualizadoUTC": "2027-01-01 11:33:49",
+  "rodadaUTC": "2027-01-01 12:00:00",
+  "atualizadoUTC": "2027-01-01 23:07:34",
   "quantidade": 206,
   "janelas": [
     {
       "inicioH": 0,
       "fimH": 24,
-      "validoDeUTC": "2027-01-01 00:00:00",
-      "validoAteUTC": "2027-01-02 00:00:00",
+      "validoDeUTC": "2027-01-01 12:00:00",
+      "validoAteUTC": "2027-01-02 12:00:00",
       "paineis": [
         {
           "code": "0001-Q1",
@@ -520,9 +520,9 @@
           "code": "[0214]",
           "lat": -27.0073,
           "lon": -48.6107,
-          "nivel": "Acompanhar",
-          "cor": "#2E8B57",
-          "ecmwf54": 2.4,
+          "nivel": "Verificar ≥54 km/h",
+          "cor": "#E85D04",
+          "ecmwf54": 37.5,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -982,9 +982,9 @@
           "code": "1228FS-01",
           "lat": -27.0073,
           "lon": -48.6098,
-          "nivel": "Acompanhar",
-          "cor": "#2E8B57",
-          "ecmwf54": 2.4,
+          "nivel": "Verificar ≥54 km/h",
+          "cor": "#E85D04",
+          "ecmwf54": 37.5,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -993,9 +993,9 @@
           "code": "1233FS-01",
           "lat": -27.0069,
           "lon": -48.6055,
-          "nivel": "Acompanhar",
-          "cor": "#2E8B57",
-          "ecmwf54": 2.4,
+          "nivel": "Verificar ≥54 km/h",
+          "cor": "#E85D04",
+          "ecmwf54": 37.5,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -1257,9 +1257,9 @@
           "code": "1215ES-01",
           "lat": -27.0305,
           "lon": -48.6052,
-          "nivel": "Acompanhar",
-          "cor": "#2E8B57",
-          "ecmwf54": 2.4,
+          "nivel": "Verificar ≥54 km/h",
+          "cor": "#E85D04",
+          "ecmwf54": 37.5,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -1499,9 +1499,9 @@
           "code": "1214FS-01",
           "lat": -27.0316,
           "lon": -48.6052,
-          "nivel": "Acompanhar",
-          "cor": "#2E8B57",
-          "ecmwf54": 2.4,
+          "nivel": "Verificar ≥54 km/h",
+          "cor": "#E85D04",
+          "ecmwf54": 37.5,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -1521,9 +1521,9 @@
           "code": "1223FS-01",
           "lat": -27.0196,
           "lon": -48.6098,
-          "nivel": "Acompanhar",
-          "cor": "#2E8B57",
-          "ecmwf54": 2.4,
+          "nivel": "Verificar ≥54 km/h",
+          "cor": "#E85D04",
+          "ecmwf54": 37.5,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -1543,9 +1543,9 @@
           "code": "1230FS-01",
           "lat": -27.0073,
           "lon": -48.6104,
-          "nivel": "Acompanhar",
-          "cor": "#2E8B57",
-          "ecmwf54": 2.4,
+          "nivel": "Verificar ≥54 km/h",
+          "cor": "#E85D04",
+          "ecmwf54": 37.5,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -1675,9 +1675,9 @@
           "code": "1293FD-02",
           "lat": -27.0623,
           "lon": -48.5961,
-          "nivel": "Acompanhar",
-          "cor": "#2E8B57",
-          "ecmwf54": 2.4,
+          "nivel": "Verificar ≥54 km/h",
+          "cor": "#E85D04",
+          "ecmwf54": 37.5,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -1686,9 +1686,9 @@
           "code": "1293FD-01",
           "lat": -27.0628,
           "lon": -48.5958,
-          "nivel": "Acompanhar",
-          "cor": "#2E8B57",
-          "ecmwf54": 2.4,
+          "nivel": "Verificar ≥54 km/h",
+          "cor": "#E85D04",
+          "ecmwf54": 37.5,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -1697,9 +1697,9 @@
           "code": "1410FS-01",
           "lat": -27.1038,
           "lon": -48.6166,
-          "nivel": "Acompanhar",
-          "cor": "#2E8B57",
-          "ecmwf54": 2.4,
+          "nivel": "Verificar ≥54 km/h",
+          "cor": "#E85D04",
+          "ecmwf54": 37.5,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -1710,7 +1710,7 @@
           "lon": -48.612,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 1.1,
+          "ecmwf54": 0,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -1721,7 +1721,7 @@
           "lon": -48.6118,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 1.1,
+          "ecmwf54": 0,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -1732,7 +1732,7 @@
           "lon": -48.6118,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 1.1,
+          "ecmwf54": 0,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -1875,7 +1875,7 @@
           "lon": -48.6128,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 1.1,
+          "ecmwf54": 0,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -1886,7 +1886,7 @@
           "lon": -48.9005,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 0.1,
+          "ecmwf54": 0,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -2137,9 +2137,9 @@
           "code": "1430PRC-01",
           "lat": -27.1154,
           "lon": -48.6099,
-          "nivel": "Acompanhar",
-          "cor": "#2E8B57",
-          "ecmwf54": 2.4,
+          "nivel": "Verificar ≥54 km/h",
+          "cor": "#E85D04",
+          "ecmwf54": 37.5,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -2161,7 +2161,7 @@
           "lon": -48.6207,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 16.2,
+          "ecmwf54": 0,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -2281,8 +2281,8 @@
     {
       "inicioH": 24,
       "fimH": 48,
-      "validoDeUTC": "2027-01-02 00:00:00",
-      "validoAteUTC": "2027-01-03 00:00:00",
+      "validoDeUTC": "2027-01-02 12:00:00",
+      "validoAteUTC": "2027-01-03 12:00:00",
       "paineis": [
         {
           "code": "0001-Q1",
@@ -2796,7 +2796,7 @@
           "lon": -48.6107,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 4.2,
+          "ecmwf54": 0.4,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -3258,7 +3258,7 @@
           "lon": -48.6098,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 4.2,
+          "ecmwf54": 0.4,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -3269,7 +3269,7 @@
           "lon": -48.6055,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 4.2,
+          "ecmwf54": 0.4,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -3346,7 +3346,7 @@
           "lon": -48.6177,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 4.9,
+          "ecmwf54": 0,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -3357,7 +3357,7 @@
           "lon": -48.6178,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 4.9,
+          "ecmwf54": 0,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -3368,7 +3368,7 @@
           "lon": -48.618,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 4.9,
+          "ecmwf54": 0,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -3379,7 +3379,7 @@
           "lon": -48.6181,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 4.9,
+          "ecmwf54": 0,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -3390,7 +3390,7 @@
           "lon": -48.618,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 4.9,
+          "ecmwf54": 0,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -3401,7 +3401,7 @@
           "lon": -48.666,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 0.1,
+          "ecmwf54": 0,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -3533,7 +3533,7 @@
           "lon": -48.6052,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 4.2,
+          "ecmwf54": 0.4,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -3775,7 +3775,7 @@
           "lon": -48.6052,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 4.2,
+          "ecmwf54": 0.4,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -3797,7 +3797,7 @@
           "lon": -48.6098,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 4.2,
+          "ecmwf54": 0.4,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -3819,7 +3819,7 @@
           "lon": -48.6104,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 4.2,
+          "ecmwf54": 0.4,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -3951,7 +3951,7 @@
           "lon": -48.5961,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 4.2,
+          "ecmwf54": 0.4,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -3962,7 +3962,7 @@
           "lon": -48.5958,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 4.2,
+          "ecmwf54": 0.4,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -3973,7 +3973,7 @@
           "lon": -48.6166,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 4.2,
+          "ecmwf54": 0.4,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -3984,7 +3984,7 @@
           "lon": -48.612,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 2.2,
+          "ecmwf54": 1.1,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -3995,7 +3995,7 @@
           "lon": -48.6118,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 2.2,
+          "ecmwf54": 1.1,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -4006,7 +4006,7 @@
           "lon": -48.6118,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 2.2,
+          "ecmwf54": 1.1,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -4138,7 +4138,7 @@
           "lon": -48.6363,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 0.1,
+          "ecmwf54": 0,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -4149,7 +4149,7 @@
           "lon": -48.6128,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 2.2,
+          "ecmwf54": 1.1,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -4413,7 +4413,7 @@
           "lon": -48.6099,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 4.2,
+          "ecmwf54": 0.4,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -4435,7 +4435,7 @@
           "lon": -48.6207,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 5,
+          "ecmwf54": 6.8,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -4555,8 +4555,8 @@
     {
       "inicioH": 48,
       "fimH": 72,
-      "validoDeUTC": "2027-01-03 00:00:00",
-      "validoAteUTC": "2027-01-04 00:00:00",
+      "validoDeUTC": "2027-01-03 12:00:00",
+      "validoAteUTC": "2027-01-04 12:00:00",
       "paineis": [
         {
           "code": "0001-Q1",
@@ -5070,7 +5070,7 @@
           "lon": -48.6107,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 0.8,
+          "ecmwf54": 0,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -5532,7 +5532,7 @@
           "lon": -48.6098,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 0.8,
+          "ecmwf54": 0,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -5543,7 +5543,7 @@
           "lon": -48.6055,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 0.8,
+          "ecmwf54": 0,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -5807,7 +5807,7 @@
           "lon": -48.6052,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 0.8,
+          "ecmwf54": 0,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -6049,7 +6049,7 @@
           "lon": -48.6052,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 0.8,
+          "ecmwf54": 0,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -6071,7 +6071,7 @@
           "lon": -48.6098,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 0.8,
+          "ecmwf54": 0,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -6093,7 +6093,7 @@
           "lon": -48.6104,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 0.8,
+          "ecmwf54": 0,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -6225,7 +6225,7 @@
           "lon": -48.5961,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 0.8,
+          "ecmwf54": 0,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -6236,7 +6236,7 @@
           "lon": -48.5958,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 0.8,
+          "ecmwf54": 0,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -6247,7 +6247,7 @@
           "lon": -48.6166,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 0.8,
+          "ecmwf54": 0,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -6687,7 +6687,7 @@
           "lon": -48.6099,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 0.8,
+          "ecmwf54": 0,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
@@ -6709,7 +6709,7 @@
           "lon": -48.6207,
           "nivel": "Acompanhar",
           "cor": "#2E8B57",
-          "ecmwf54": 1.8,
+          "ecmwf54": 1.6,
           "gefs54": 0,
           "ecmwf90": 0,
           "gefs90": 0
